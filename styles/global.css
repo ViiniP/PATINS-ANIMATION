@@ -44,3 +44,8 @@ h2 {
 button {
     font: var(--button-label);
 }
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
